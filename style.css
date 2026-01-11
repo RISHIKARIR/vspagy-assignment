@@ -1,0 +1,489 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+.main-bg{
+    font-family: "Anek Latin", sans-serif;
+    background-image: url(Assets/bg-img.png);
+    background-size: cover;
+}
+
+
+
+
+
+.logo-img{
+    width:40%;
+    margin-bottom: 40px;
+}
+
+
+
+.lhs{
+    position: absolute;
+    margin: 70px 0 0 110px;
+    
+}
+
+
+
+.Blue{
+    color: darkblue;
+}
+.btn{
+    background-color: darkblue;
+    color: white;
+    
+}
+
+
+
+#Lines{
+    height: 100px;
+}
+
+.s-icon{
+    height: 20px;
+}
+
+
+.Number-section{
+    position: absolute;
+    right: 10%;
+    top:20%;
+}
+.right-section{
+    background-image: url(Assets/bg-right.png);
+    background-size: cover;
+    position: absolute;
+    width: 40%;
+    height: 100%;
+    top: 0;
+    right: 0;
+}
+
+.Phone-input{
+    display: flex;
+    background-color: white;
+    height: 50px;
+    width: 400px;
+    align-items: center;
+    margin-bottom: 20px;
+    
+}
+
+
+.Phone-input input{
+    border: none;
+    width: 100%;
+}
+
+
+.Login-form{
+display: flex;
+justify-content: center;
+align-items: center;
+width: 100%;
+}
+
+footer{
+    position: fixed;
+    bottom: 0;
+    right: 25%;
+}
+
+
+
+.hidden{
+    display: none;
+}
+
+
+a{
+    text-decoration: none;
+}
+
+
+
+
+
+.otp-box{
+    height: 50px;
+    width: 50px;
+    text-align: center;
+    border: none;
+}
+
+
+
+.otp-field{
+    display: flex;
+    justify-content: space-around;
+}
+
+
+
+
+
+
+.pg-logo{
+        height:30px;
+}
+
+
+.user-icon{
+    height: 40px;
+    width: 40px;
+    color: white;
+    font-weight: 500;
+    background-color: darkblue;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+
+body{  
+     font-family: "Anek Latin", sans-serif;
+
+}
+
+
+
+
+
+.cardd{
+    height: 100px;
+    width: 240px;  
+    border-radius: 20px;
+     padding: 16px 15px;
+    background-color: white;
+}
+
+
+
+
+.head{
+    margin-left: 120px;
+    margin-bottom: 20px;
+    
+}
+
+
+
+
+
+
+.Dashboard{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 110px;
+}
+
+
+
+
+.value{
+font-size: 30px;
+font-weight: 500;
+
+}
+
+
+
+
+.icon{
+      height: 40px;
+    width: 40px;
+    display: flex;
+   align-self: flex-end;
+
+}
+.icon img{
+    height: 40px;
+    
+}
+
+
+
+.list-cards{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+
+.main-card{
+  width:260px; 
+  background: #fff;
+  border-radius: 14px;
+  padding: 16px;
+  height: 120px;
+  position: relative;
+
+}
+
+
+.main-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.main-card:hover {
+    cursor: pointer;
+  transform: translateY(-6px);
+  
+}
+
+
+.status{
+  font-size: 12px;
+  padding: 2px;
+  border-radius: 6px;
+}
+
+.status.pending{
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status.done{
+  background: #d4edda;
+  color: #155724;
+}
+
+
+
+
+.arrow{
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+}
+
+
+
+.search-box{
+  position: relative;
+  width: 100%;
+}
+
+
+
+.search-box input{
+  height: 34px;
+  padding: 0 36px 0 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.search-box img{
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 14px;
+}
+
+
+
+
+
+.advisor-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.advisor-info {
+  width: 380px;
+  padding: 20px;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.emp-badge {
+  background: #ffe6a7;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+
+
+.tabs {
+  display: flex;
+  gap: 40px;
+  margin-top: 8px;
+}
+
+.tab {
+  font-size: 14px;
+  color: #8a8a8a;
+  padding-bottom: 8px;
+}
+
+.tab.active {
+  color: #0d6efd;
+  border-bottom: 3px solid #0d6efd;
+  font-weight: 500;
+}
+
+.tab-line {
+  width: 100%;
+  height: 1px;
+  background-color: #e6e6e6;
+  margin-bottom: 20px;
+}
+
+
+
+
+.call-box {
+  display: flex;
+  gap: 12px;
+  background: #f3f8ff;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 12px;
+  
+  align-items: center;
+}
+
+.call-icon {
+  font-size: 10px;
+}
+
+.call{
+    height: 40px;
+
+}
+
+
+.advisor-stats {
+  display: flex;
+  gap: 20px;
+}
+
+.stat-card {
+  width: 180px;
+  height: 150px;
+  padding: 10px;
+  border-radius: 14px;
+  background: #fff;
+}
+
+
+
+.info-text{
+    color: darkblue;
+}
+
+.contact-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.contact-card {
+  width: 230px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #eee;
+}
+
+.phone-field {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 6px 8px;
+}
+
+.country-code {
+  margin-right: 6px;
+  color: #555;
+}
+
+.phone-field input {
+  border: none;
+  outline: none;
+  width: 100%;
+}
+
+
+.error-text {
+  font-size: 12px;
+  margin-top: 4px;
+  color: red;
+}
+
+.hidden{
+  display: none !important;
+}
+
+
+
+.update-bar {
+  margin-top: 40px;
+  width: 100%;
+  padding: 16px 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+   border-top: 1px solid #e6e6e6;
+}
+
+
+
+
+.message{
+  position: fixed;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #e6f4ea;
+  color: #1e7e34;
+  padding: 12px 20px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  
+}
+
+.message-icon {
+  width: 22px;
+  height: 22px;
+  background-color: #28a745;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+
+
+
+
+
+
+
+
+
+
+

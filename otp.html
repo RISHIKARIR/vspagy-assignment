@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otp page</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@100..800&display=swap" rel="stylesheet">
+</head>
+</head>
+<body class="main-bg">
+    
+    <div class="lhs">
+        <img src="Assets/vspagy-logo.png" class="logo-img" alt="logo">
+
+        <h2 class="fw-bold Blue">Advisor Referral Program </h2>
+        <p class="mb-5">A program designed to empower you, your friends, and your family.</p>
+        
+        <div id="Lines">
+        <span><img src="Assets/grow-icon.png" class="s-icon"> GROW |</span> &nbsp;
+        <span><img src="Assets/succeed-icon.png" class="s-icon">  SUCCEED |</span> &nbsp;
+        <span><img src="Assets/empower-icon.png" class="s-icon"> EMPOWER</span>
+        </div>
+
+    </div>
+
+     <div class="right-section">
+
+    <div class="Number-section">
+        <h2 class="fw-normal">Login</h2>
+        <p class="mb-4">Welcome back mate!</p>
+        <p>Enter the OTP sent to +91 <span class="contact-no fw-bold">9999999999</span>
+             or <a href="index.html">Change Number</a></p>
+        
+        <form>
+
+            <div class="otp-field mb-2">
+                
+        <input type="text" class="otp-box" maxlength="1" placeholder="0">
+        <input type="text" class="otp-box" maxlength="1" placeholder="0">
+        <input type="text" class="otp-box" maxlength="1" placeholder="0">
+        <input type="text" class="otp-box" maxlength="1" placeholder="0">
+        <input type="text" class="otp-box" maxlength="1" placeholder="0">
+        <input type="text" class="otp-box" maxlength="1" placeholder="0"> 
+    </div> 
+
+
+    <div  class="mb-1 d-flex gap-2">
+          <p> OTP not received? </p>
+        <a href="#"> <img src="Assets/resend-icon.png" class="s-icon">Resend</a> 
+        </div>
+
+
+
+    <p id="error-otp" class="hidden text-danger fs-6">Invalid OTP</p>    
+    <button type="submit" class="btn verify w-100">Verify & Login</button>
+   
+    </div>
+
+    </form>
+
+   
+
+
+ <footer>
+
+    <p>All rights reserved 2026</p>
+
+    </footer>
+
+
+
+
+
+<script src="otp.js"></script>
+
+
+</body>
+</html>

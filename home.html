@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@100..800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+<nav>
+<div class="shadow  mb-5 bg-body d-flex justify-content-between align-items-center">
+    <div class="container p-3 d-flex justify-content-between align-items-center">
+      
+    <img src="Assets/vspagy-logo.png" class="pg-logo" alt="logo">
+
+    <div class="d-flex gap-2">
+        <span class="user-icon fw-bold">R</span>
+
+        <span class="d-flex flex-column">
+        <span class="fw-bold">Rajesh Chakraborthy</span>
+        <a href="index.html"><img src="Assets/logout-icon.png" class="s-icon"></img>Logout</a>
+        </span>
+    </div>
+
+</div>
+
+</div>
+
+</nav>
+
+<main>
+        
+    <h5 class="head">Advisor Summary Dashboard</h5>
+    <div class="Dashboard mb-5">
+        
+        
+        <div class="cardd shadow d-flex justify-content-between">
+           <div class="left-area d-flex flex-column">
+            <p class="mb-1 fw-light">Total Advisors </p>
+            <span class="value">50 </span>
+
+            </div>
+            <div class="icon">
+                 <img  src="Assets/total-advisor-icon.png" alt="Advisor-logo">   
+            </div>
+
+
+        </div>
+
+            
+       
+
+        <div class="cardd shadow d-flex justify-content-between">
+             <div class="left-area d-flex flex-column">
+            <p class="mb-1 fw-light">Participating Advisors </p>
+            <span class="value">25 </span>
+
+            </div>
+            <div class="icon">
+                 <img  src="Assets/participating-advisor-icon.png" alt="Advisor-logo">   
+            </div>
+
+        </div>
+        <div class="cardd shadow d-flex justify-content-between">
+             <div class="left-area d-flex flex-column">
+            <p class="mb-1 fw-light">Total Referrals</p>
+            <span class="value">982</span>
+
+            </div>
+            <div class="icon">
+                 <img src="Assets/total-referrals-icon.png" alt="Advisor-logo">   
+            </div>
+
+        </div>
+
+        
+        <div class="cardd shadow d-flex justify-content-between">
+
+             <div class="left-area d-flex flex-column">
+            <p class="mb-1 fw-light">Contact Details Captured</p>
+            <span class="value">420</span>
+
+            </div>
+            <div class="icon">
+                 <img  src="Assets/contact-detail-capture-icon.png" alt="Advisor-logo">   
+            </div>
+
+        </div>
+</div>
+
+
+    <section class="container mb-5">
+
+ 
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h5 class="mb-0">Advisor - Referral Summary</h5>
+
+    <div class="d-flex gap-3 align-items-center">
+      <select class="form-select form-select w-auto">
+        <option>Descending</option>
+        <option>Ascending</option>
+      </select>
+
+      <div class="search-box">
+        <input type="text" id="searchbox" placeholder="Search advisor" />
+        <img src="Assets/search-icon.png" alt="search">
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="list-cards">
+
+    <div class=" main-card shadow" data-referral="55" data-completed="13" data-name="Rishi Kumar Yadav">
+      <div class="d-flex justify-content-between">
+        <span class="name">Rishi Kumar Yadav</span>
+        <span class="status pending">Pending</span>
+      </div>
+      <p class="text-muted mb-3">Referral 55 | Completed 13</p>
+      <div class="arrow"><img src="Assets/open-icon.png" class="s-icon"></div>
+    </div>
+
+    
+
+
+    <div class=" main-card shadow" data-referral="21" data-completed="2" data-name="Aarav Kumar">
+      <div class="d-flex justify-content-between">
+        <span class="name">Aarav Kumar</span>
+        <span class="status pending">Pending</span>
+      </div>
+      <p class="text-muted mb-3">Referral 21 | Completed 2</p>
+      <div class="arrow"><img src="Assets/open-icon.png" class="s-icon"></div>
+    </div>
+
+   
+
+
+    <div class=" main-card shadow" data-referral="11" data-completed="11" data-name="Priya Sharma">
+      <div class="d-flex justify-content-between">
+        <span class="name">Priya Sharma</span>
+        <span class="status done">Done</span>
+      </div>
+      <p class="text-muted mb-3">Referral 11 | Completed 11</p>
+      <div class="arrow"><img src="Assets/open-icon.png" class="s-icon"></div>
+    </div>
+
+   
+
+
+    <div class=" main-card shadow" data-referral="44" data-completed="31" data-name="Arjun Reddy">
+      <div class="d-flex justify-content-between">
+        <span class="name">Arjun Reddy</span>
+        <span class="status pending">Pending</span>
+      </div>
+      <p class="text-muted mb-3">Referral 44 | Completed 31</p>
+      <div class="arrow"><img src="Assets/open-icon.png" class="s-icon"></div>
+    </div>
+
+
+    <div class=" main-card shadow" data-referral="71" data-completed="0" data-name="Vivaan Patel">
+      <div class="d-flex justify-content-between">
+        <span class="name">Vivaan Patel</span>
+        <span class="status pending">Pending</span>
+      </div>
+      <p class="text-muted mb-3">Referral 71 | Completed 0</p>
+      <div class="arrow"><img src="Assets/open-icon.png" class="s-icon"></div>
+    </div>
+
+   
+
+    <div class=" main-card shadow" data-referral="8" data-completed="8" data-name="Rohit Verma">
+      <div class="d-flex justify-content-between">
+        <span class="name">Rohit Verma</span>
+        <span class="status pending">Pending</span>
+      </div>
+      <p class="text-muted mb-3">Referral 8 | Completed 8</p>
+      <div class="arrow"><img src="Assets/open-icon.png"  class="s-icon"></div>
+    </div>
+
+
+
+    <div class=" main-card shadow" data-referral="3" data-completed="2" data-name="Meera Desai">
+      <div class="d-flex justify-content-between">
+        <span class="name">Meera Desai</span>
+        <span class="status pending">Pending</span>
+      </div>
+      <p class="text-muted mb-3">Referral 3 | Completed 2</p>
+      <div class="arrow"><img src="Assets/open-icon.png"  class="s-icon"></div>
+    </div>
+
+    
+
+    <div class=" main-card shadow" data-referral="55" data-completed="37" data-name="Neha Shubhrani Singh">
+      <div class="d-flex justify-content-between">
+        <span class="name">Neha Shubhrani Singh</span>
+        <span class="status pending">Pending</span>
+      </div>
+      <p class="text-muted mb-3">Referral 55 | Completed 37</p>
+      <div class="arrow"><img src="Assets/open-icon.png"  class="s-icon"></div>
+    </div>
+
+        <div class=" main-card shadow" data-referral="22" data-completed="21" data-name="Yash Prithviraj Bhatia">
+      <div class="d-flex justify-content-between">
+        <span class="name">Yash Prithviraj Bhatia</span>
+        <span class="status pending">Pending</span>
+      </div>
+      <p class="text-muted mb-3">Referral 22 | Completed 21</p>
+      <div class="arrow"><img src="Assets/open-icon.png"  class="s-icon"></div>
+    </div>
+
+
+
+    <div class=" main-card shadow" data-referral="17" data-completed="17" data-name="Kunal Nair">
+      <div class="d-flex justify-content-between">
+        <span class="name">Kunal Nair</span>
+        <span class="status done">Done</span>
+      </div>
+      <p class="text-muted mb-3">Referral 17 | Completed 17</p>
+      <div class="arrow"><img src="Assets/open-icon.png"  class="s-icon"></div>
+    </div>
+
+
+
+    <div class="main-card shadow" data-referral="3" data-completed="0" data-name="Rishi Kumar Yadav">
+      <div class="d-flex justify-content-between">
+        <span class="name">Rishi Kumar Yadav</span>
+        <span class="status pending">Pending</span>
+      </div>
+      <p class="text-muted mb-3">Referral 3 | Completed 0</p>
+      <div class="arrow"><img src="Assets/open-icon.png"  class="s-icon"></div>
+    </div>
+
+    
+
+
+    <div class=" main-card shadow" data-referral="8" data-completed="8" data-name="Ayesha Khan">
+      <div class="d-flex justify-content-between">
+        <span class="name">Ayesha Khan</span>
+        <span class="status done">Done</span>
+      </div>
+      <p class="text-muted mb-3">Referral 8 | Completed 8</p>
+      <div class="arrow"><img src="Assets/open-icon.png"  class="s-icon"></div>
+    </div>
+
+
+
+    <div class=" main-card shadow" data-referral="38" data-completed="38" data-name="Sanya Radhakrishna K.">
+      <div class="d-flex justify-content-between">
+        <span class="name">Sanya Radhakrishna K.</span>
+        <span class="status done">Done</span>
+      </div>
+      <p class="text-muted mb-3">Referral 38 | Completed 38</p>
+      <div class="arrow"><img src="Assets/open-icon.png"  class="s-icon"></div>
+    </div>
+
+  
+    
+    <div class=" main-card shadow" data-referral="35" data-completed="14" data-name="Ishaan Joshi">
+      <div class="d-flex justify-content-between">
+        <span class="name">Ishaan Joshi</span>
+        <span class="status pending">Pending</span>
+      </div>
+      <p class="text-muted mb-3">Referral 35 | Completed 14</p>
+      <div class="arrow"><img src="Assets/open-icon.png"  class="s-icon"></div>
+    </div>
+
+   
+    <div class=" main-card shadow" data-referral="68" data-completed="66" data-name="Vikram Mehta">
+      <div class="d-flex justify-content-between">
+        <span class="name">Vikram Mehta</span>
+        <span class="status pending">Pending</span>
+      </div>
+      <p class="text-muted mb-3">Referral 68 | Completed 66</p>
+      <div class="arrow"><img src="Assets/open-icon.png"  class="s-icon"></div>
+    </div>
+
+    
+    <div class=" main-card shadow" data-referral="35" data-completed="10" data-name="Gagandeep Singh Sarao">
+      <div class="d-flex justify-content-between">
+        <span class="name">Gagandeep Singh Sarao</span>
+        <span class="status pending">Pending</span>
+      </div>
+      <p class="text-muted mb-3">Referral 35 | Completed 10</p>
+      <div class="arrow"><img src="Assets/open-icon.png"  class="s-icon"></div>
+    </div>
+
+  </div>
+</section>
+</main>
+
+
+
+<script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Details</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@100..800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+<nav>
+<div class="shadow mb-5 bg-body d-flex justify-content-between align-items-center">
+    <div class="container p-3 d-flex justify-content-between align-items-center">
+      
+    <img src="Assets/vspagy-logo.png" class="pg-logo" alt="logo">
+
+    <div class="d-flex gap-2">
+        <span class="user-icon fw-bold">R</span>
+
+        <span class="d-flex flex-column">
+        <span class="fw-bold">Rajesh Chakraborthy</span>
+        <a href="index.html"><img src="Assets/logout-icon.png" class="s-icon"></img>Logout</a>
+        </span>
+    </div>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<div id="toast" class="message hidden">
+  <span class="toast-icon">✔</span>
+  <span>Thank you! Contact info updated successfully.</span>
+</div>
+
+
+<main class="container">
+
+  <div class="mt-4 mb-2">
+    <a href="home.html" class="text-primary text-decoration-none"><img src="Assets/chevron-left-icon.png" class="s-icon"> Back</a>
+  </div>
+
+  <h5 class="mb-4">Advisor Details</h5>
+
+
+  <div class="advisor-top">
+
+    
+    <div class="advisor-info shadow">
+      <span class="emp-badge">EMP005128</span>
+      <h6 class="mt-2" id="advisorName">Rishi Kumar Yadav</h6>
+
+      <div class="call-box">
+        <span class="call-icon"><img src="Assets/call-icon.png" alt="call-icon" class="call"></span>
+        <div>
+          <small>Call them now to complete the referrals</small>
+          <div>+91 982365000</div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="advisor-stats">
+      <div class="stat-card shadow">
+        <img src="Assets/participating-advisor-icon.png" class="h-25 mb-2">
+        <p>Total Referral Submitted</p>
+        <h4 id="referralCount">55</h4>
+      </div>
+
+      <div class="stat-card shadow">
+        <img src="Assets/contact-detail-capture-icon.png" class="h-25 mb-2">
+        <p>Total Referral Completed</p>
+        <h4 id="completedCount">13</h4>
+      </div>
+    </div>
+
+  </div>
+
+  
+  <h6 class="mt-5 fs-5">Add Contact Info</h6>
+<div class="tabs">
+  <span class="tab active">Earn unlimited income</span>
+  <span class="tab">Exploring the world</span>
+</div>
+
+<div class="tab-line"></div>
+
+
+
+ <div class="info-row mb-4">
+  <div class="d-flex align-items-center justify-content-between gap-2">
+    <span class="text-primary"><img src="Assets/check-mark-icon.png" class="s-icon">
+      Complete the referrals by filling out the mobile numbers
+    </span>
+  
+
+  <select class="form-select w-auto">
+    <option>Both</option>
+  </select>
+  </div>
+</div>
+
+
+  <div class="contact-list">
+
+    <div class="contact-card">
+      <p>Dev Kumar</p>
+      <div class="phone-field">
+        <span class="country-code">+91</span>
+        <input type="text" placeholder="Add Mobile Number" class="contact-input"> 
+      </div>
+      <small class="error-text hidden">Mobile number is invalid.</small>
+    </div>
+
+    <div class="contact-card">
+      <p>Prabhu Rameshwarprasadam</p>
+      <div class="phone-field">
+        <span class="country-code">+91</span>
+        <input type="text" placeholder="Add Mobile Number" class="contact-input">
+      </div>
+      <small class="error-text hidden">Mobile number is invalid.</small>
+    </div>
+
+    <div class="contact-card">
+      <p>Karan Singh</p>
+      <div class="phone-field">
+        <span class="country-code">+91</span>
+        <input type="text" placeholder="Add Mobile Number" class="contact-input">
+      </div>
+      <small class="error-text hidden">Mobile number is invalid.</small>
+    </div>
+
+    <div class="contact-card">
+      <p>Kriti</p>
+      <div class="phone-field">
+        <span class="country-code">+91</span>
+        <input type="text"  placeholder="Add Mobile Number" class="contact-input">
+      </div>
+      <small class="error-text hidden">Mobile number is invalid.</small>
+    </div>
+
+    <div class="contact-card">
+      <p>Muhammad Ali Khan</p>
+      <div class="phone-field">
+        <span class="country-code">+91</span>
+        <input type="text" placeholder="Add Mobile Number" class="contact-input">
+      </div>
+      <small class="error-text hidden">Mobile number is invalid.</small>
+    </div>
+    <div class="contact-card">
+      <p>Himani Khatter</p>
+      <div class="phone-field">
+        <span class="country-code">+91</span>
+        <input type="text" placeholder="Add Mobile Number" class="contact-input">
+      </div>
+      <small class="error-text hidden">Mobile number is invalid.</small>
+    </div>
+
+  </div>
+
+  
+  <div class="update-bar">
+    <span>15 Contacts Updated Till Now</span>
+    <button id="updateBtn" class="btn btn-primary">
+      Update Contact Info
+    </button>
+  </div>
+
+</main>
+
+<script src="detail.js"></script>
+</body>
+</html>
